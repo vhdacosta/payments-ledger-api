@@ -5,7 +5,7 @@ A double-entry accounting ledger API that simulates a mini payment processor. It
 ## Actors
 - **Merchant:** creates and views their own payments.
 - **Administrator:** can do everything, including refunds.
-- **Analyst:** views data and discrepancies, with no write permission.
+- **Analyst:** views payments, ledger entries, and balances, with no write permission.
 - **End customer:** appears as the payer, with no access to the API.
 
 ## Glossary
@@ -14,9 +14,8 @@ A double-entry accounting ledger API that simulates a mini payment processor. It
 - **Transaction:** group of entries that moves money between accounts. Its debits equal its credits.
 - **Ledger entry:** immutable debit or credit line on one account, belonging to a transaction.
 - **Fee:** cost of the payment, the merchant receives the base amount minus the fee, and the fee goes to the platform fees account. Refunds return the fee. Fee: 1.19% with a minimum of R$ 0.50, based on Stripe Brazil's public Pix pricing.
-- **Settlement:** wip
-- **Discrepancy:** wip
-- **Idempotency key:** wip
+- **Settlement:** Payout of the cash amount in the merchant account.
+- **Idempotency key:** Key to identify different transactions and not allow double transaction entries to flood the system.
 
 ## Example
 Base amount: R$ 100.00
