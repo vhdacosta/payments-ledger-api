@@ -5,8 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "fastapi>=0.165.0",
-    "uvicorn>=0.55.0",
+    "fastapi[standard]>=0.165.0",
 ]
 
 [build-system]
@@ -19,6 +18,9 @@ dev = [
     "pre-commit>=4.7.0",
     "ruff>=0.17.6",
 ]
+
+[tool.fastapi]
+entrypoint = "payments_ledger_api.main:app"
 
 [tool.ruff]
 line-length = 88
