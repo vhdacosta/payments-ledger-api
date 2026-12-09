@@ -10,7 +10,7 @@ A double-entry accounting ledger API that simulates a mini payment processor. It
 
 ## Glossary
 - **Accounts:** container of value in the ledger, such as platform cash, merchant account or platform's fee account. Accounts have a direction (debit or credit). Balance is not stored by hand, but computed from ledger entries.
-- **Payment:** business object that represents a charge from a customer to a merchant. Has an amount, status and external ID. Payment with a status that moves money produces a transaction.
+- **Payment:** business object that represents a charge from a customer to a merchant. Has an amount, status. Payment with a status that moves money produces a transaction.
 - **Transaction:** group of entries that moves money between accounts. Its debits equal its credits.
 - **Ledger entry:** immutable debit or credit line on one account, belonging to a transaction.
 - **Fee:** cost of the payment, the merchant receives the base amount minus the fee, and the fee goes to the platform fees account. Refunds return the fee. Fee: 1.19% with a minimum of R$ 0.50, based on Stripe Brazil's public Pix pricing.
